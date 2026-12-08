@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-08T05:07:19.072410+00:00",
+  "summary": {
+    "assets_evaluated": 8,
+    "avg_raw_faces": 4520.0,
+    "avg_decimated_faces": 2184.9,
+    "avg_reduction_percent": 31.83,
+    "avg_surface_error": 0.02021,
+    "avg_triangle_quality": 0.6227,
+    "avg_uv_coverage": 0.96,
+    "avg_total_time_ms": 1717.69
+  },
+  "records": [
+    {
+      "label": "Medieval Sapphire Broadsword",
+      "prompt": "A rusted, medieval broadsword with a glowing blue sapphire in the hilt",
+      "archetype": "broadsword",
+      "style": "medieval",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 26496,
+      "raw_faces": 8832,
+      "decimated_faces": 2399,
+      "target_faces": 2400,
+      "reduction_percent": 72.84,
+      "mean_surface_error": 0.00426,
+      "hausdorff_approx": 0.00979,
+      "mean_triangle_quality": 0.7155,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 3.25,
+        "mesh_generation": 80.37,
+        "uv_unwrapping": 139.54,
+        "texture_synthesis": 141.36,
+        "qem_decimation": 2205.91,
+        "glb_export": 286.77
+      },
+      "total_time_ms": 2857.42
+    },
+    {
+      "label": "Tavern Oak Chair",
+      "prompt": "A carved wooden medieval tavern chair with forged iron corner rivets",
+      "archetype": "chair",
+      "style": "medieval",
+      "semantic_similarity": 0.4206,
+      "raw_vertices": 4656,
+      "raw_faces": 1552,
+      "decimated_faces": 1552,
+      "target_faces": 2200,
+      "reduction_percent": 0.0,
+      "mean_surface_error": 0.01625,
+      "hausdorff_approx": 0.03786,
+      "mean_triangle_quality": 0.6375,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.24,
+        "mesh_generation": 59.66,
+        "uv_unwrapping": 37.8,
+        "texture_synthesis": 136.05,
+        "qem_decimation": 110.36,
+        "glb_export": 155.13
+      },
+      "total_time_ms": 501.43
+    },
+    {
+      "label": "Cyberpunk Recon Drone",
+      "prompt": "A futuristic stealth titanium quadcopter drone with glowing cyan optical sensor",
+      "archetype": "drone",
+      "style": "sci_fi",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 26208,
+      "raw_faces": 8736,
+      "decimated_faces": 2793,
+      "target_faces": 2800,
+      "reduction_percent": 68.03,
+      "mean_surface_error": 0.01046,
+      "hausdorff_approx": 0.02373,
+      "mean_triangle_quality": 0.5291,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.9,
+        "mesh_generation": 91.77,
+        "uv_unwrapping": 147.09,
+        "texture_synthesis": 136.56,
+        "qem_decimation": 3358.84,
+        "glb_export": 222.57
+      },
+      "total_time_ms": 3959.89
+    },
+    {
+      "label": "Arcane Emerald Potion",
+      "prompt": "A glowing emerald magic potion flask with ornate gold collar and oak cork",
+      "archetype": "potion",
+      "style": "stylized",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 20736,
+      "raw_faces": 6912,
+      "decimated_faces": 2187,
+      "target_faces": 2200,
+      "reduction_percent": 68.36,
+      "mean_surface_error": 0.01781,
+      "hausdorff_approx": 0.03813,
+      "mean_triangle_quality": 0.5876,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.08,
+        "mesh_generation": 48.74,
+        "uv_unwrapping": 114.47,
+        "texture_synthesis": 190.37,
+        "qem_decimation": 1973.9,
+        "glb_export": 275.87
+      },
+      "total_time_ms": 2605.58
+    },
+    {
+      "label": "Paladin War Helmet",
+      "prompt": "A knight forged steel helmet with golden crest and glowing amber visor",
+      "archetype": "helmet",
+      "style": "medieval",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 11232,
+      "raw_faces": 3744,
+      "decimated_faces": 2414,
+      "target_faces": 2400,
+      "reduction_percent": 35.52,
+      "mean_surface_error": 0.0289,
+      "hausdorff_approx": 0.06365,
+      "mean_triangle_quality": 0.6974,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 3.2,
+        "mesh_generation": 33.65,
+        "uv_unwrapping": 62.46,
+        "texture_synthesis": 152.0,
+        "qem_decimation": 1371.83,
+        "glb_export": 312.17
+      },
+      "total_time_ms": 1935.46
+    },
+    {
+      "label": "Quantum Supply Crate",
+      "prompt": "A sci-fi dark titanium cargo crate with glowing purple energy strips",
+      "archetype": "crate",
+      "style": "sci_fi",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 4608,
+      "raw_faces": 1536,
+      "decimated_faces": 1536,
+      "target_faces": 2000,
+      "reduction_percent": 0.0,
+      "mean_surface_error": 0.04873,
+      "hausdorff_approx": 0.11209,
+      "mean_triangle_quality": 0.6411,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.83,
+        "mesh_generation": 36.63,
+        "uv_unwrapping": 41.26,
+        "texture_synthesis": 152.92,
+        "qem_decimation": 45.81,
+        "glb_export": 155.41
+      },
+      "total_time_ms": 435.03
+    },
+    {
+      "label": "Arcane Quartz Cluster",
+      "prompt": "A glowing violet crystal shard cluster emerging from carved stone",
+      "archetype": "crystal",
+      "style": "stylized",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 6720,
+      "raw_faces": 2240,
+      "decimated_faces": 2197,
+      "target_faces": 2200,
+      "reduction_percent": 1.92,
+      "mean_surface_error": 0.01783,
+      "hausdorff_approx": 0.03999,
+      "mean_triangle_quality": 0.7414,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.04,
+        "mesh_generation": 34.65,
+        "uv_unwrapping": 36.65,
+        "texture_synthesis": 131.37,
+        "qem_decimation": 196.12,
+        "glb_export": 199.05
+      },
+      "total_time_ms": 600.01
+    },
+    {
+      "label": "Dwarven Rune Warhammer",
+      "prompt": "A forged steel warhammer with glowing cyan rune core and oak haft",
+      "archetype": "hammer",
+      "style": "medieval",
+      "semantic_similarity": 0.42,
+      "raw_vertices": 7824,
+      "raw_faces": 2608,
+      "decimated_faces": 2401,
+      "target_faces": 2400,
+      "reduction_percent": 7.94,
+      "mean_surface_error": 0.0174,
+      "hausdorff_approx": 0.03513,
+      "mean_triangle_quality": 0.4317,
+      "uv_coverage": 0.96,
+      "stage_timings_ms": {
+        "prompt_analysis": 2.62,
+        "mesh_generation": 27.88,
+        "uv_unwrapping": 45.99,
+        "texture_synthesis": 183.2,
+        "qem_decimation": 318.08,
+        "glb_export": 268.8
+      },
+      "total_time_ms": 846.71
+    }
+  ],
+  "qem_sweep": [
+    {
+      "target_faces": 12000,
+      "decimated_faces": 8832,
+      "reduction_percent": 0.0,
+      "mean_surface_error": 0.00445,
+      "hausdorff_approx": 0.0098,
+      "mean_triangle_quality": 0.7846
+    },
+    {
+      "target_faces": 8000,
+      "decimated_faces": 7997,
+      "reduction_percent": 9.45,
+      "mean_surface_error": 0.00439,
+      "hausdorff_approx": 0.00991,
+      "mean_triangle_quality": 0.7908
+    },
+    {
+      "target_faces": 5000,
+      "decimated_faces": 4993,
+      "reduction_percent": 43.47,
+      "mean_surface_error": 0.00442,
+      "hausdorff_approx": 0.01008,
+      "mean_triangle_quality": 0.7396
+    },
+    {
+      "target_faces": 3000,
+      "decimated_faces": 2993,
+      "reduction_percent": 66.11,
+      "mean_surface_error": 0.00446,
+      "hausdorff_approx": 0.00996,
+      "mean_triangle_quality": 0.7309
+    },
+    {
+      "target_faces": 1500,
+      "decimated_faces": 1493,
+      "reduction_percent": 83.1,
+      "mean_surface_error": 0.00485,
+      "hausdorff_approx": 0.01188,
+      "mean_triangle_quality": 0.6585
+    }
+  ]
+}
